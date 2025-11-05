@@ -34,7 +34,6 @@ HTML_TEMPLATE = """
 </head>
 <body onload="updateForm()">
     <h2>Elliptic Curve Order Finder</h2>
-    # <p>Run <code>find_Curve_Order.py</code> in your browser.</p>
     
     <form action="/run" method="post">
         <div>
