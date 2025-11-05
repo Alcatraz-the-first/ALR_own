@@ -48,7 +48,7 @@ HTML_TEMPLATE = """
         <div>
             <label for="Choice_of_Coeff">Choice of Coeff:</label>
             <select id="Choice_of_Coeff" name="Choice_of_Coeff" onchange="updateForm()">
-                <option value="0">0: From Command Line</option>
+                <option value="0">0: Manual</option>
                 <option value="1">1: Random</option>
             </select>
         </div>
